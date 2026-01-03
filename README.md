@@ -22,12 +22,12 @@ Initialize the environment:
     uv init --python 3.13
 
 Install required dependencies:
-    uv add agno openai python-dotenv fastapi
-    uv add fastapi["standard"] uvicorn
-    uv add numpy pandas matplotlib seaborn scikit-learn pip
-    uv add duckdb
-    uv add sqlalchemy
-    uv add ddgs
+   - uv add agno openai python-dotenv fastapi
+   - uv add fastapi["standard"] uvicorn
+   - uv add numpy pandas matplotlib seaborn scikit-learn pip
+   - uv add duckdb
+   - uv add sqlalchemy
+   - uv add ddgs
 
 ---
 
@@ -40,8 +40,3 @@ Create a `.env` file in the project root and add:
 ## ▶️ Run the Project
     uv run app.py
 
----
-
-## 📌 Author
-Bhura  
-Final-Year B.Tech (CSE) Student
